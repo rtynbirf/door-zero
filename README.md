@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/door-zero"><img src="banner.png" width="100%" alt="door-zero — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/door-zero@main/repo-muse.svg" width="100%" alt="Муза door-zero: мастерская ПУСТОЙ ПРОЁМ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -14,13 +8,25 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы door-zero в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы door-zero №65 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 55 | 10 | 147 | 2026-11-30 | 1 |
+| 55 | 10 | 148 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# door-zero
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/door-zero"><img src="banner.png" width="100%" alt="door-zero — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # door-zero
 
